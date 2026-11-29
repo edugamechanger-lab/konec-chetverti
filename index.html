@@ -104,52 +104,33 @@ footer{padding:28px 0 48px;font-size:15px;opacity:.7;text-align:center}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.pick a{display:block;background:var(--soft);border-radius:20px;padding:22px;color:var(--ink);text-decoration:none;border:2px solid transparent}
-.pick a:hover{border-color:var(--lav)}
-.pick b{display:block;font-size:20px;margin:8px 0 4px}
-.hint{background:var(--soft);border-radius:14px;padding:14px 16px;margin-bottom:16px;font-size:17px}
-.prompt-card .hint{background:var(--soft)}
-section[style] .prompt-card .hint{background:#f7f6ff}
-.tips{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
-.tips div{border:2px solid var(--line);border-radius:18px;padding:18px 20px;font-size:17px}
-.tips b{display:block;color:var(--indigo);margin-bottom:4px}
-.bf{background:linear-gradient(135deg,#1b1b4d,#2e2a7a);color:#fff;border-radius:24px;padding:32px;margin-top:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px;align-items:start}
+.pc{background:var(--soft);border-radius:20px;padding:22px}
+.pc h3{font-size:20px;margin-bottom:6px}.pc p{font-size:17px;margin-bottom:16px}
+.pc .btn{width:100%}.pc .copy-status{display:block;margin-top:8px;font-size:15px}
+.pc pre{background:#fff;max-height:320px}
+.bf{background:linear-gradient(135deg,#1b1b4d,#2e2a7a);color:#fff;border-radius:24px;padding:32px}
 .bf h2{color:#fff}.bf .badge{display:inline-block;background:#ffd84d;color:#1b1b4d;font-weight:800;border-radius:10px;padding:4px 12px;font-size:15px;margin-bottom:14px}
-.bf ul{margin:14px 0 22px 22px}.bf li{margin-bottom:6px}
+.bf ul{list-style:none;margin:14px 0 22px}.bf li{margin-bottom:8px}
 .bf .btn{background:#ffd84d;border-color:#ffd84d;color:#1b1b4d}
-@media (max-width:760px){.pick,.tips{grid-template-columns:1fr}}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="hero">
   <svg class="squiggle" viewBox="0 0 90 70" fill="none" aria-hidden="true"><path d="M6 52C6 20 22 14 26 34C30 54 40 58 44 30C48 6 60 6 62 30C64 52 74 52 82 24" stroke="#a5a0f5" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <svg class="star" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0C32 20 40 28 60 30C40 32 32 40 30 60C28 40 20 32 0 30C20 28 28 20 30 0Z" fill="#5b5bf0"/></svg>
   <svg class="star2" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 0C32 20 40 28 60 30C40 32 32 40 30 60C28 40 20 32 0 30C20 28 28 20 30 0Z" fill="#a5a0f5"/></svg>
   <div class="wrap">
     <div class="kicker">3 готовых промпта для учителя</div>
     <h1>Конец четверти <span class="acc">без горы тетрадок</span> 🥲</h1>
-    <p class="lead">Контрольные, отчеты, непроверенные работы и бесконечное «А можно переписать?». Подстелим соломку заранее: три промпта, которые заберут на себя самую нудную часть.</p>
-    <p class="lead" style="margin-top:12px">Копируете промпт, вставляете в ChatGPT, Claude, Qwen или другую нейросеть, отвечаете на вопросы. Готово.</p>
-    <div class="pick">
-      <a href="#p1"><div class="num">1</div><b>Контрольные и проверочные</b>Варианты, ответы, критерии</a>
-      <a href="#p2"><div class="num">2</div><b>Отчеты и обратная связь</b>Для учеников, родителей, администрации</a>
-      <a href="#p3"><div class="num">3</div><b>Проверка тестов</b>Баллы, отметки, сводная таблица</a>
-    </div>
-  </div>
-</header>
-
-<section id="p1">
-  <div class="wrap">
-    <div class="kicker">Промпт 1 из 3</div>
-    <h2>Контрольная за вечер</h2>
-    <p class="lead" style="margin-top:10px">Составит контрольную, срез или проверочную: равноценные варианты, ответы, критерии и шкала отметок. Сразу в виде для печати.</p>
-    <div class="prompt-card">
-      <p class="hint"><b>Что подготовить:</b> Сначала задаст вопросы: предмет, класс, темы, время, число вариантов. Можно загрузить учебник.</p>
-      <div class="prompt-actions">
-        <button class="btn" type="button" data-copy="mp1">Скопировать промпт</button>
-        <span class="copy-status" role="status" aria-live="polite"></span>
-      </div>
+    <p class="lead">Скопируйте промпт, вставьте в ChatGPT, Claude, Qwen или другую нейросеть и ответьте на ее вопросы.</p>
+    <div class="cards">
+    <div class="pc">
+      <div class="num">1</div>
+      <h3>Контрольные и проверочные</h3>
+      <p>Варианты одной сложности, ответы, критерии и шкала отметок.</p>
+      <button class="btn" type="button" data-copy="mp1">Скопировать промпт</button>
+      <span class="copy-status" role="status" aria-live="polite"></span>
       <details><summary>Посмотреть текст промпта</summary><pre id="mp1">Ты — опытный учитель и методист. Помоги мне составить контрольную или проверочную работу.
 
 Сначала уточни у меня:
@@ -177,19 +158,12 @@ section[style] .prompt-card .hint{background:#f7f6ff}
 
 Начни с уточняющих вопросов.</pre></details>
     </div>
-  </div>
-</section>
-<section id="p2" style="background:var(--soft)">
-  <div class="wrap">
-    <div class="kicker">Промпт 2 из 3</div>
-    <h2>Отчет без канцелярита</h2>
-    <p class="lead" style="margin-top:10px">Напишет обратную связь ученикам и родителям или аналитический отчет по итогам четверти. Сильные стороны, затруднения, динамика, рекомендации.</p>
-    <div class="prompt-card">
-      <p class="hint"><b>Что подготовить:</b> Пришлите обезличенные результаты, таблицу успеваемости или просто заметки в свободной форме.</p>
-      <div class="prompt-actions">
-        <button class="btn" type="button" data-copy="mp2">Скопировать промпт</button>
-        <span class="copy-status" role="status" aria-live="polite"></span>
-      </div>
+    <div class="pc">
+      <div class="num">2</div>
+      <h3>Отчеты и обратная связь</h3>
+      <p>Для учеников, родителей и администрации, без канцелярита.</p>
+      <button class="btn" type="button" data-copy="mp2">Скопировать промпт</button>
+      <span class="copy-status" role="status" aria-live="polite"></span>
       <details><summary>Посмотреть текст промпта</summary><pre id="mp2">Ты — мой педагогический ассистент. Помоги мне подготовить обратную связь для учеников, родителей или аналитический отчёт по итогам четверти.
 
 Сначала уточни:
@@ -215,19 +189,12 @@ section[style] .prompt-card .hint{background:#f7f6ff}
 
 Предоставь готовый текст, который я смогу сразу использовать.</pre></details>
     </div>
-  </div>
-</section>
-<section id="p3">
-  <div class="wrap">
-    <div class="kicker">Промпт 3 из 3</div>
-    <h2>Проверка тестов</h2>
-    <p class="lead" style="margin-top:10px">Проверит работы по вашим ключам и критериям, соберет общую таблицу и покажет, какие темы повторить с классом.</p>
-    <div class="prompt-card">
-      <p class="hint"><b>Что подготовить:</b> Загрузите задания, ключи и обезличенные фото или таблицу ответов. Спорные ответы ИИ отметит для ручной проверки.</p>
-      <div class="prompt-actions">
-        <button class="btn" type="button" data-copy="mp3">Скопировать промпт</button>
-        <span class="copy-status" role="status" aria-live="polite"></span>
-      </div>
+    <div class="pc">
+      <div class="num">3</div>
+      <h3>Проверка тестов</h3>
+      <p>Баллы, отметки и сводная таблица: какие темы повторить.</p>
+      <button class="btn" type="button" data-copy="mp3">Скопировать промпт</button>
+      <span class="copy-status" role="status" aria-live="polite"></span>
       <details><summary>Посмотреть текст промпта</summary><pre id="mp3">Ты — мой педагогический ассистент по проверке тестовых работ.
 
 Попроси меня загрузить:
@@ -257,33 +224,24 @@ section[style] .prompt-card .hint{background:#f7f6ff}
 
 Начни с запроса необходимых материалов.</pre></details>
     </div>
-  </div>
-</section>
-<section style="background:var(--soft)">
-  <div class="wrap">
-    <h2>Чтобы <span class="acc">сработало с первого раза</span></h2>
-    <div class="tips">
-      <div><b>Обезличивайте</b>Вместо фамилий номера или инициалы. Нейросети не нужны персональные данные детей.</div>
-      <div><b>Давайте материалы</b>Учебник, ключи, свою шкалу отметок. Чем больше опоры, тем меньше ИИ додумывает.</div>
-      <div><b>Проверяйте итог</b>Задания, подсчеты и отметки перед выдачей смотрите сами. Последнее слово за вами.</div>
     </div>
   </div>
-</section>
-<section>
+</header>
+<section style="padding-top:8px">
   <div class="wrap">
     <div class="bf" id="bf">
-      <span class="badge">Черная пятница · до −52% · до 30 ноября</span>
-      <h2>Хотите не только пользоваться готовыми промптами, но и научиться самой?</h2>
+      <span class="badge">Черная пятница · скидки до −52% на все обучения · до 30 ноября</span>
+      <h2>Хотите, чтобы рутину делала нейросеть, а не вы?</h2>
       <ul>
-        <li>Настраивать ИИ под свой предмет и педагогические задачи</li>
-        <li>Делегировать нейросетям рутину и готовить уроки за 20 минут</li>
-        <li>Создавать презентации, видео, образовательные игры и интерактивы</li>
+        <li>▫️ Настраивать ИИ под свой предмет и педагогические задачи</li>
+        <li>▫️ Делегировать нейросетям рутину и готовить уроки за 20 минут</li>
+        <li>▫️ Создавать презентации, видео, образовательные игры и интерактивы</li>
       </ul>
-      <a class="btn" href="https://edhacking.getcourse.ru/black-friday-2026?utm_source=instagram&utm_medium=leadmagnet&utm_campaign=black-friday-2026" target="_blank" rel="noopener">Смотреть предложения</a>
+      <a class="btn" href="https://edhacking.getcourse.ru/black-friday-2026?utm_source=instagram&utm_medium=leadmagnet&utm_campaign=black-friday-2026" target="_blank" rel="noopener">Смотреть все предложения</a>
     </div>
     <div class="tg" style="margin-top:20px">
       <h2>Больше промптов для учителя</h2>
-      <p>В моем Телеграм-канале «Креативный переворот в учительской» делюсь промптами, метапромптами и идеями, как делегировать ИИ школьную рутину.</p>
+      <p>В моем Телеграм-канале «Креативный переворот в учительской» делюсь промптами и идеями, как отдать ИИ школьную рутину.</p>
       <a class="btn" data-tg href="https://t.me/+7sPl4z8dBiw2YTVi" target="_blank" rel="noopener">Перейти в Телеграм</a>
     </div>
   </div>
@@ -292,10 +250,10 @@ section[style] .prompt-card .hint{background:#f7f6ff}
 <script>
   document.querySelectorAll('[data-copy]').forEach(function(b){
     b.addEventListener('click',function(){
-      var t=document.getElementById(b.dataset.copy).textContent, s=b.parentNode.querySelector('.copy-status');
+      var t=document.getElementById(b.dataset.copy).textContent, s=b.nextElementSibling;
       function ok(){s.textContent='Скопировано! Вставляйте в нейросеть';setTimeout(function(){s.textContent=''},3000)}
-      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
       function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(e){s.textContent='Откройте текст ниже и скопируйте вручную'}a.remove()}
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
     });
   });
   if(new Date()>new Date('2026-12-01T00:00:00+03:00')){var bf=document.getElementById('bf');if(bf)bf.remove();}
